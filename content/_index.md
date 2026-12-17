@@ -1,6 +1,7 @@
 ---
 title: "Bold Stoat"
-description: "Helping established UK businesses overcome ageing custom software, reduce risk and meet the changing needs of their business."
+pageTitlePrefix: "Custom software modernisation for UK businesses"
+description: "Unlock business growth, reduce risk and modernise the custom software you depend on, without replacing everything at once."
 ---
 
 **What could your business achieve if your software wasn't holding it back?**

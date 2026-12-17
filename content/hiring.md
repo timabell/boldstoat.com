@@ -1,5 +1,6 @@
 ---
 title: "Hiring"
+pageTitlePrefix: "Independent B2B sales partners, commission-only"
 description: "Commission-only partnership for independent B2B sales professionals with SME relationships."
 ---
 
