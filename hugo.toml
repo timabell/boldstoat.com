@@ -16,6 +16,7 @@ tagline = "Your software shouldn’t be your bottleneck."
 [params.founder]
 name = "Tim Abell"
 sameAs = [
+	"https://www.linkedin.com/in/timabell/",
 	"https://github.com/timabell",
 	"https://charmconsulting.co.uk/",
 	"https://0x5.uk/",
