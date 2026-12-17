@@ -4,9 +4,24 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	{{- $title := .Params.pageTitlePrefix | default .Title }}
-	<title>{{ if eq $title site.Title }}{{ site.Title }}{{ else }}{{ $title }} | {{ site.Title }}{{ end }}</title>
-	<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
+	{{- $fullTitle := cond (eq $title site.Title) site.Title (printf "%s | %s" $title site.Title) }}
+	{{- $description := .Description | default site.Params.description }}
+	<title>{{ $fullTitle }}</title>
+	<meta name="description" content="{{ $description }}">
 	<link rel="canonical" href="{{ .Permalink }}">
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="{{ site.Title }}">
+	<meta property="og:locale" content="{{ replace site.Language.Locale "-" "_" }}">
+	<meta property="og:title" content="{{ $fullTitle }}">
+	<meta property="og:description" content="{{ $description }}">
+	<meta property="og:url" content="{{ .Permalink }}">
+	{{- with site.Params.socialImage }}
+	<meta property="og:image" content="{{ .src | absURL }}">
+	<meta property="og:image:width" content="{{ .width }}">
+	<meta property="og:image:height" content="{{ .height }}">
+	<meta property="og:image:alt" content="{{ site.Title }}: {{ .tagline }}">
+	<meta name="twitter:card" content="summary_large_image">
+	{{- end }}
 	<link rel="icon" href="{{ "images/stoat.svg" | relURL }}" type="image/svg+xml">
 	<link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
 </head>

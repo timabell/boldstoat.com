@@ -7,6 +7,12 @@ enableRobotsTXT = true
 [params]
 description = "Making software modernisation more accessible to small and medium-sized businesses."
 
+[params.socialImage]
+src = "images/social-preview.png"
+width = 1200
+height = 630
+tagline = "Your software shouldn’t be your bottleneck."
+
 [params.contact]
 email = "boldstoat@0x5.uk"
 phone = "+44 (0)7779 577969"
