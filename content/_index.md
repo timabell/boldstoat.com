@@ -1,6 +1,7 @@
 ---
 title: "Bold Stoat"
 pageTitlePrefix: "Custom software modernisation for UK businesses"
+heading: "Legacy software, modernised"
 description: "Unlock business growth, reduce risk and modernise the custom software you depend on, without replacing everything at once."
 ---
 

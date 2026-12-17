@@ -16,11 +16,7 @@
 			<div class="masthead">
 				<a class="home" href="{{ site.Home.RelPermalink }}">
 					<img class="logo" src="{{ "images/stoat.svg" | relURL }}" alt="" width="124" height="80">
-					{{- if .IsHome }}
-					<h1 class="wordmark">{{ site.Title }}</h1>
-					{{- else }}
 					<span class="wordmark">{{ site.Title }}</span>
-					{{- end }}
 				</a>
 				<nav>
 					{{- range site.Menus.main }}
@@ -35,9 +31,7 @@
 			</p>
 			{{- end }}
 		</header>
-		{{- if not .IsHome }}
-		<h1>{{ .Title }}</h1>
-		{{- end }}
+		<h1>{{ .Params.heading | default .Title }}</h1>
 		{{ .Content }}
 	</main>
 </body>
