@@ -1,10 +1,25 @@
 baseURL = "https://boldstoat.com/"
 locale = "en-GB"
 title = "Bold Stoat"
-disableKinds = ["taxonomy", "term", "section", "page", "RSS", "sitemap", "robotsTXT", "404"]
+disableKinds = ["taxonomy", "term", "section", "RSS", "sitemap", "robotsTXT", "404"]
 
 [params]
 description = "Making software modernisation more accessible to small and medium-sized businesses."
 
+[params.contact]
+email = "boldstoat@0x5.uk"
+phone = "+44 (0)7779 577969"
+phoneLink = "+447779577969"
+
 [outputs]
 home = ["HTML"]
+
+[[menus.main]]
+name = "Home"
+pageRef = "/"
+weight = 10
+
+[[menus.main]]
+name = "Hiring"
+pageRef = "/hiring"
+weight = 20

@@ -3,8 +3,6 @@ title: "Bold Stoat"
 description: "Helping established businesses modernise the custom software they depend on."
 ---
 
-Contact: [boldstoat@0x5.uk](mailto:boldstoat@0x5.uk) | [+44 (0)7779 577969](tel:+447779577969)
-
 Based in North Hampshire, UK.
 
 **Your business has moved on. Has your software?**
@@ -34,29 +32,6 @@ You'll have an actionable roadmap to help you make informed decisions about what
 If you choose to proceed with Bold Stoat, the aim is to deliver improvements incrementally, keeping your business running and focusing on tangible value at each stage. AI-assisted engineering is a means to deliver that value, not a substitute for experienced engineering judgement, testing or maintainability.
 
 If this sounds like your business, [let's talk about your software](mailto:boldstoat@0x5.uk?subject=Software%20modernisation).
-
-## For independent sales partners
-
-**Already helping SME owners solve business problems?**
-
-If you're an experienced independent B2B sales professional, you may already know businesses struggling with outdated custom software. Bold Stoat could give you an additional, complementary service to offer those relationships and a new source of commission income.
-
-I'm looking for independent commercial partners who can identify suitable businesses, open doors and develop qualified opportunities. You don't need to be a software engineer: I'll handle the technical discovery, proposals and delivery.
-
-The proposed arrangement is:
-
-- 20% commission on collected revenue from qualifying assessments and implementation projects, excluding VAT.
-- Non-exclusive, commission-only, alongside your existing commercial activities.
-- Clear, agreed rules for customer attribution and commission entitlement.
-- Direct access to the founder, with no layers of sales management.
-
-*(This does not constitute a legal agreement or formal offer; all agreements will be subject to formal written and signed agreements.)*
-
-Bold Stoat is a new venture. There is no established sales pipeline or guaranteed income. This is an opportunity to help shape the commercial offering from the outset, rather than take on a salaried sales role.
-
-I'm particularly interested in people with established SME relationships in Hampshire and Berkshire who are comfortable generating their own opportunities.
-
-[Let's have an exploratory conversation](mailto:boldstoat@0x5.uk?subject=Independent%20sales%20partnership).
 
 ## About Bold Stoat
 

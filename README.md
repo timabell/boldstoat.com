@@ -1,9 +1,12 @@
 # Bold Stoat
 
-Single-page static site for [boldstoat.com](https://boldstoat.com/), built with [Hugo](https://gohugo.io/). No theme, JavaScript or external assets.
+Static site for [boldstoat.com](https://boldstoat.com/), built with [Hugo](https://gohugo.io/). No theme, JavaScript or external assets.
 
-- Page copy: `content/_index.md`
-- Layout: `layouts/home.html`
+- Homepage copy: `content/_index.md`
+- Hiring page copy (served at `/hiring/`): `content/hiring.md`
+- Layout (shared by all pages, with the logo and nav): `layouts/all.html`
+- Nav links: `[[menus.main]]` in `hugo.toml`
+- Contact details shown under every page heading: `[params.contact]` in `hugo.toml`
 - Styles: `static/css/site.css`
 - Logo and favicon: `static/images/stoat.svg`
 
