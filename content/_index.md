@@ -53,7 +53,7 @@ I'm particularly interested in people with established SME relationships in Hamp
 
 ## About Bold Stoat
 
-I'm Tim Abell, an independent software professional since 2012, with experience across small businesses, large enterprises and government, spanning legacy software, modernisation, DevOps and software delivery.
+I'm Tim Abell, an software professional since 2000, with experience across small businesses, large enterprises and government, spanning legacy software, modernisation, DevOps and software delivery.
 
 I'm starting Bold Stoat to make high-quality software modernisation economically viable for more businesses. The goal is simple: dependable, maintainable software that supports your business, rather than becoming a burden on it.
 
