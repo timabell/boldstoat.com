@@ -67,6 +67,10 @@ What would you change about your business tomorrow if your software could keep u
 
 ## About Bold Stoat
 
-I'm Tim Abell, an independent software professional since 2012, with experience across small businesses, large enterprises and government, spanning legacy systems, modernisation, DevOps and software delivery.
+I'm Tim Abell. I've been working professionally in software since 2000, with experience across small businesses, large enterprises and government, spanning legacy systems, modernisation, DevOps and software delivery.
 
-I'm starting Bold Stoat to make high-quality software modernisation economically viable for more businesses. You can read more about my approach in my [leader's guide to technical debt](https://charmconsulting.co.uk/2020/11/27/leaders-guide-to-technical-debt/) and [approaches to refactoring, technical debt and legacy code](https://0x5.uk/2020/07/09/approaches-to-refactoring-and-technical-debt/).
+I'm starting Bold Stoat to make high-quality software modernisation economically viable for more businesses.
+
+If you'd like to understand more about the underlying problems with ageing software — often referred to as *technical debt* — I've written about these challenges in my [leader's guide to technical debt](https://charmconsulting.co.uk/2020/11/27/leaders-guide-to-technical-debt/) and [approaches to refactoring, technical debt and legacy code](https://0x5.uk/2020/07/09/approaches-to-refactoring-and-technical-debt/).
+
+These articles predate the recent advances in AI-assisted software development. The problems remain, but the economics of solving them are changing.
