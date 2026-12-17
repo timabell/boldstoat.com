@@ -1,0 +1,20 @@
+#!/bin/sh
+# Runs hugo in docker so nothing needs installing on the host.
+set -e
+HUGO_VERSION=$(sed -n 's/^hugo *= *"\(.*\)"/\1/p' mise.toml)
+
+(
+	while ! nc -z localhost 1313; do sleep 0.1; done
+	xdg-open http://localhost:1313/
+) &
+
+echo "Starting on http://localhost:1313/"
+
+# 1313 serves both the site and the live reload websocket
+exec docker run --rm -it --init \
+	-u "$(id -u):$(id -g)" \
+	-e HUGO_CACHEDIR=/tmp/hugo_cache \
+	-v "$PWD":/project -w /project \
+	-p 127.0.0.1:1313:1313 \
+	"ghcr.io/gohugoio/hugo:v$HUGO_VERSION" \
+	server --bind 0.0.0.0 --port 1313 --baseURL http://localhost:1313/ "$@"

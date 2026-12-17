@@ -1,0 +1,10 @@
+baseURL = "https://boldstoat.com/"
+locale = "en-GB"
+title = "Bold Stoat"
+disableKinds = ["taxonomy", "term", "section", "page", "RSS", "sitemap", "robotsTXT", "404"]
+
+[params]
+description = "Making software modernisation more accessible to small and medium-sized businesses."
+
+[outputs]
+home = ["HTML"]

@@ -1,0 +1,11 @@
+#!/bin/sh
+# Runs hugo from the path (install via mise). See ./up-docker for docker.
+set -e
+
+(
+	while ! nc -z localhost 1313; do sleep 0.1; done
+	xdg-open http://localhost:1313/
+) &
+
+echo "hugo server $*"
+exec hugo server "$@"
