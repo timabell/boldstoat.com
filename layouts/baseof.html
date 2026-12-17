@@ -24,6 +24,21 @@
 	{{- end }}
 	<link rel="icon" href="{{ "images/stoat.svg" | relURL }}" type="image/svg+xml">
 	<link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+	{{- if .IsHome }}
+	{{- $organisation := dict
+		"@context" "https://schema.org"
+		"@type" "Organization"
+		"name" site.Title
+		"url" site.Home.Permalink
+		"logo" ("images/stoat.svg" | absURL)
+		"description" $description
+		"email" site.Params.contact.email
+		"telephone" site.Params.contact.phoneLink
+		"areaServed" (dict "@type" "Country" "name" "United Kingdom")
+		"founder" (dict "@type" "Person" "name" site.Params.founder.name "sameAs" site.Params.founder.sameAs)
+	}}
+	<script type="application/ld+json">{{ $organisation | jsonify | safeJS }}</script>
+	{{- end }}
 </head>
 <body>
 	<main>

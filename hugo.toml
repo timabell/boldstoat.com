@@ -13,6 +13,14 @@ width = 1200
 height = 630
 tagline = "Your software shouldn’t be your bottleneck."
 
+[params.founder]
+name = "Tim Abell"
+sameAs = [
+	"https://github.com/timabell",
+	"https://charmconsulting.co.uk/",
+	"https://0x5.uk/",
+]
+
 [params.contact]
 email = "boldstoat@0x5.uk"
 phone = "+44 (0)7779 577969"
