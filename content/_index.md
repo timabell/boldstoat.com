@@ -1,40 +1,72 @@
 ---
 title: "Bold Stoat"
-description: "Helping established businesses modernise the custom software they depend on."
+description: "Helping established UK businesses overcome ageing custom software, reduce risk and meet the changing needs of their business."
 ---
 
-Based in North Hampshire, UK.
+**What could your business achieve if your software wasn't holding it back?**
 
-**Your business has moved on. Has your software?**
+Your business needs to grow, adapt and compete. But the custom software you depend on has become so difficult to change that perfectly reasonable business requests are met with delays, prohibitive costs or a flat no.
 
-Bold Stoat helps established businesses modernise the custom software they depend on, without the cost and disruption of replacing everything at once.
+Bold Stoat helps established businesses break out of that situation, modernising the software they already rely on without having to replace everything at once.
 
+## Is this your business?
 
-## For businesses
+We're particularly interested in established UK businesses with annual turnover of roughly £5–100 million that rely on bespoke software for important parts of their operations. It might have been developed by your own staff or by an external supplier.
 
-Perhaps the software that once gave your business an advantage is now holding it back. Simple changes take too long, security risks are mounting, and finding people who understand your systems is becoming increasingly difficult.
+Do any of these sound familiar?
 
-You know something needs to change, but a complete rewrite is expensive, risky and disruptive.
+- **Business opportunities are going begging.** New products, services, integrations or ways of working are delayed or abandoned because your software can't accommodate them.
+- **You're paying people to work around your software.** Spreadsheets, duplicate data entry and manual processes fill the gaps your systems should be addressing.
+- **Even simple changes are expensive.** Your developers spend more time untangling existing software than delivering what the business needs next.
+- **Nobody can release with confidence.** Testing is largely manual, deployments are stressful and fixing one thing risks breaking something else.
+- **Security updates keep getting deferred.** Ageing frameworks, unsupported dependencies and tightly coupled systems make even essential patches difficult to apply.
+- **You're dependent on a handful of people.** If a key developer or supplier disappeared tomorrow, you might struggle to maintain the systems that keep your business running.
 
-Recent advances in AI-assisted software engineering are opening up possibilities that were previously too expensive to consider. You don't need to become an expert in AI or build an in-house software development capability to benefit.
+You don't need to recognise every symptom. The important thing is that there's a real business need going unmet, a cost worth reducing or a risk worth addressing.
 
-### Find a practical way forward
+## Doing nothing is becoming riskier
 
-Start with a fixed-price software modernisation assessment. Understand:
+What was an acceptable level of software risk a few years ago may no longer be acceptable today.
 
-- Where your existing software is costing you money, limiting growth or exposing your business to risk.
-- Which parts of your systems are worth keeping and which need to change.
-- Where you depend too heavily on particular people or outdated technology.
-- What improvements to prioritise, with indicative costs, risks and business benefits.
+The [CVE Program's published figures](https://www.cve.org/About/Metrics) show over 72,000 publicly recorded software vulnerabilities in the first nine months of 2026, compared with around 48,000 in the whole of 2025.
 
-You'll have an actionable roadmap to help you make informed decisions about what to do next, without committing to a large implementation project.
+The UK's National Cyber Security Centre [warned in December 2026](https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response) that increasingly capable AI and agentic attack tools are making cyber attacks easier to automate. It urges businesses to reassess previously accepted risks and replace or remove internet-facing legacy systems that cannot be adequately protected.
 
-If you choose to proceed with Bold Stoat, the aim is to deliver improvements incrementally, keeping your business running and focusing on tangible value at each stage. AI-assisted engineering is a means to deliver that value, not a substitute for experienced engineering judgement, testing or maintainability.
+If it takes your business weeks to test and deploy a security fix, or an essential system cannot be upgraded at all, how will you keep up?
 
-If this sounds like your business, [let's talk about your software](mailto:boldstoat@0x5.uk?subject=Software%20modernisation).
+An inability to change software safely is no longer just a brake on growth. It is also a security and business continuity problem.
+
+## Start with a software modernisation assessment
+
+Before committing to anything, let's have a no-obligation phone conversation about your business, what's holding it back and whether we can help.
+
+If we're a good fit, the next step is a fixed-price software modernisation assessment. We'll look at your software, how it is maintained and delivered, and what the business needs from it.
+
+You'll get a practical, prioritised roadmap covering:
+
+- Business opportunities you could unlock and avoidable costs you could reduce.
+- Technical debt, ageing dependencies, security exposure and reliance on key individuals.
+- How automated testing and reliable delivery could make changes safer and faster.
+- What to keep, improve, replace or retire, with indicative costs, benefits and risks.
+
+There's no commitment to a subsequent implementation project. If you choose to proceed, we'll deliver improvements to your live systems in small, tested steps, reducing the risk of disruption and delivering business value sooner.
+
+AI-assisted engineering can make improvements affordable that previously couldn't be justified, without you having to invest in new AI capabilities of your own.
+
+## When we're not the right fit
+
+If standard off-the-shelf software meets your needs, we'd rather see you use it than pay to maintain unnecessary custom code. We're also not offering additional developers on day rates, generic AI training, or help building your own AI development platform.
+
+We're looking for businesses with an identifiable commercial problem and a decision-maker prepared to address it, rather than modernisation for its own sake.
+
+## Let's talk
+
+What would you change about your business tomorrow if your software could keep up?
+
+[Arrange a no-obligation phone call](mailto:boldstoat@0x5.uk?subject=Initial%20software%20modernisation%20discussion). Tell me a little about your business and what's holding you back. We'll explore whether an assessment would be worthwhile, with no commitment to proceed.
 
 ## About Bold Stoat
 
-I'm Tim Abell, an software professional since 2000, with experience across small businesses, large enterprises and government, spanning legacy software, modernisation, DevOps and software delivery.
+I'm Tim Abell, an independent software professional since 2012, with experience across small businesses, large enterprises and government, spanning legacy systems, modernisation, DevOps and software delivery.
 
-I'm starting Bold Stoat to make high-quality software modernisation economically viable for more businesses. The goal is simple: dependable, maintainable software that supports your business, rather than becoming a burden on it.
+I'm starting Bold Stoat to make high-quality software modernisation economically viable for more businesses. You can read more about my approach in my [leader's guide to technical debt](https://charmconsulting.co.uk/2020/11/27/leaders-guide-to-technical-debt/) and [approaches to refactoring, technical debt and legacy code](https://0x5.uk/2020/07/09/approaches-to-refactoring-and-technical-debt/).
