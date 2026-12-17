@@ -1,6 +1,8 @@
 ---
 title: "Bold Stoat"
-description: "Helping established UK businesses overcome ageing custom software, reduce risk and meet the changing needs of their business."
+pageTitlePrefix: "Custom software modernisation for UK businesses"
+heading: "Legacy software, modernised"
+description: "Unlock business growth, reduce risk and modernise the custom software you depend on, without replacing everything at once."
 ---
 
 **What could your business achieve if your software wasn't holding it back?**
@@ -67,7 +69,7 @@ What would you change about your business tomorrow if your software could keep u
 
 ## About Bold Stoat
 
-I'm Tim Abell. I've been working professionally in software since 2000, with experience across small businesses, large enterprises and government, spanning legacy systems, modernisation, DevOps and software delivery.
+I'm [Tim Abell](https://www.linkedin.com/in/timabell/). I've been working professionally in software since 2000, with experience across small businesses, large enterprises and government, spanning legacy systems, modernisation, DevOps and software delivery.
 
 I'm starting Bold Stoat to make high-quality software modernisation economically viable for more businesses.
 

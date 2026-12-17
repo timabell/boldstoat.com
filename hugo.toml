@@ -1,10 +1,26 @@
 baseURL = "https://boldstoat.com/"
 locale = "en-GB"
 title = "Bold Stoat"
-disableKinds = ["taxonomy", "term", "section", "RSS", "sitemap", "robotsTXT", "404"]
+disableKinds = ["taxonomy", "term", "section", "RSS"]
+enableRobotsTXT = true
 
 [params]
 description = "Making software modernisation more accessible to small and medium-sized businesses."
+
+[params.socialImage]
+src = "images/social-preview.png"
+width = 1200
+height = 630
+tagline = "Your software shouldn’t be your bottleneck."
+
+[params.founder]
+name = "Tim Abell"
+sameAs = [
+	"https://www.linkedin.com/in/timabell/",
+	"https://github.com/timabell",
+	"https://charmconsulting.co.uk/",
+	"https://0x5.uk/",
+]
 
 [params.contact]
 email = "boldstoat@0x5.uk"

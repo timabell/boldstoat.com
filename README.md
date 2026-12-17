@@ -4,11 +4,16 @@ Static site for [boldstoat.com](https://boldstoat.com/), built with [Hugo](https
 
 - Homepage copy: `content/_index.md`
 - Hiring page copy (served at `/hiring/`): `content/hiring.md`
-- Layout (shared by all pages, with the logo and nav): `layouts/all.html`
+- Visible page heading: `heading` in its front matter (falls back to `title`)
+- Browser and search-result title for a page: `pageTitlePrefix` in its front matter (falls back to `title`; " | Bold Stoat" is appended)
+- Layout (shared by all pages, with the logo and nav): `layouts/baseof.html`, with each page's body from `layouts/all.html` (or `layouts/404.html` for the not-found page)
+- `robots.txt` (pointing crawlers at the generated `sitemap.xml`): `layouts/robots.txt`
 - Nav links: `[[menus.main]]` in `hugo.toml`
 - Contact details shown under every page heading: `[params.contact]` in `hugo.toml`
+- Founder name and profile links (LinkedIn, GitHub and so on) used in the homepage's structured data for search engines: `[params.founder]` in `hugo.toml`
 - Styles: `static/css/site.css`
 - Logo and favicon: `static/images/stoat.svg`
+- Link-preview image for LinkedIn, Slack and so on (PNG, because those sites don't show SVG): `static/images/social-preview.png`. Its path, size and tagline are in `[params.socialImage]` in `hugo.toml`. Regenerate it from the logo and those settings with `./generate-assets.sh` (needs hugo, jq, ImageMagick and the DejaVu Sans fonts) after changing any of them, and commit the result
 
 The Hugo version is pinned in `mise.toml` and is used by the local scripts and the deployment workflow.
 
