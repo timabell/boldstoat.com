@@ -3,9 +3,14 @@ title: "Bold Stoat"
 description: "Helping established businesses modernise the custom software they depend on."
 ---
 
+Contact: [boldstoat@0x5.uk](mailto:boldstoat@0x5.uk) | [+44 (0)7779 577969](tel:+447779577969)
+
+Based in North Hampshire, UK.
+
 **Your business has moved on. Has your software?**
 
 Bold Stoat helps established businesses modernise the custom software they depend on, without the cost and disruption of replacing everything at once.
+
 
 ## For businesses
 
@@ -36,7 +41,7 @@ If this sounds like your business, [let's talk about your software](mailto:bolds
 
 If you're an experienced independent B2B sales professional, you may already know businesses struggling with outdated custom software. Bold Stoat could give you an additional, complementary service to offer those relationships and a new source of commission income.
 
-I'm looking for two independent commercial partners who can identify suitable businesses, open doors and develop qualified opportunities. You don't need to be a software engineer: I'll handle the technical discovery, proposals and delivery.
+I'm looking for independent commercial partners who can identify suitable businesses, open doors and develop qualified opportunities. You don't need to be a software engineer: I'll handle the technical discovery, proposals and delivery.
 
 The proposed arrangement is:
 
@@ -44,6 +49,8 @@ The proposed arrangement is:
 - Non-exclusive, commission-only, alongside your existing commercial activities.
 - Clear, agreed rules for customer attribution and commission entitlement.
 - Direct access to the founder, with no layers of sales management.
+
+*(This does not constitute a legal agreement or formal offer; all agreements will be subject to formal written and signed agreements.)*
 
 Bold Stoat is a new venture. There is no established sales pipeline or guaranteed income. This is an opportunity to help shape the commercial offering from the outset, rather than take on a salaried sales role.
 
@@ -56,7 +63,3 @@ I'm particularly interested in people with established SME relationships in Hamp
 I'm Tim Abell, an software professional since 2000, with experience across small businesses, large enterprises and government, spanning legacy software, modernisation, DevOps and software delivery.
 
 I'm starting Bold Stoat to make high-quality software modernisation economically viable for more businesses. The goal is simple: dependable, maintainable software that supports your business, rather than becoming a burden on it.
-
-Based in North Hampshire, UK.
-
-[boldstoat@0x5.uk](mailto:boldstoat@0x5.uk)
