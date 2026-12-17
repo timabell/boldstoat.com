@@ -6,7 +6,8 @@ Static site for [boldstoat.com](https://boldstoat.com/), built with [Hugo](https
 - Hiring page copy (served at `/hiring/`): `content/hiring.md`
 - Visible page heading: `heading` in its front matter (falls back to `title`)
 - Browser and search-result title for a page: `pageTitlePrefix` in its front matter (falls back to `title`; " | Bold Stoat" is appended)
-- Layout (shared by all pages, with the logo and nav): `layouts/all.html`
+- Layout (shared by all pages, with the logo and nav): `layouts/baseof.html`, with each page's body from `layouts/all.html` (or `layouts/404.html` for the not-found page)
+- `robots.txt` (pointing crawlers at the generated `sitemap.xml`): `layouts/robots.txt`
 - Nav links: `[[menus.main]]` in `hugo.toml`
 - Contact details shown under every page heading: `[params.contact]` in `hugo.toml`
 - Styles: `static/css/site.css`

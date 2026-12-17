@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Locale }}">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	{{- $title := .Params.pageTitlePrefix | default .Title }}
+	<title>{{ if eq $title site.Title }}{{ site.Title }}{{ else }}{{ $title }} | {{ site.Title }}{{ end }}</title>
+	<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
+	<link rel="canonical" href="{{ .Permalink }}">
+	<link rel="icon" href="{{ "images/stoat.svg" | relURL }}" type="image/svg+xml">
+	<link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+</head>
+<body>
+	<main>
+		<header>
+			<div class="masthead">
+				<a class="home" href="{{ site.Home.RelPermalink }}">
+					<img class="logo" src="{{ "images/stoat.svg" | relURL }}" alt="" width="124" height="80">
+					<span class="wordmark">{{ site.Title }}</span>
+				</a>
+				<nav>
+					{{- range site.Menus.main }}
+					<a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a>
+					{{- end }}
+				</nav>
+			</div>
+			{{- with site.Params.contact }}
+			<p class="contact">
+				<a href="mailto:{{ .email }}">{{ .email }}</a>
+				<a href="tel:{{ .phoneLink }}">{{ .phone }}</a>
+			</p>
+			{{- end }}
+		</header>
+		<h1>{{ .Params.heading | default .Title }}</h1>
+		{{- block "main" . }}{{ end }}
+	</main>
+</body>
+</html>

@@ -1,7 +1,8 @@
 baseURL = "https://boldstoat.com/"
 locale = "en-GB"
 title = "Bold Stoat"
-disableKinds = ["taxonomy", "term", "section", "RSS", "sitemap", "robotsTXT", "404"]
+disableKinds = ["taxonomy", "term", "section", "RSS"]
+enableRobotsTXT = true
 
 [params]
 description = "Making software modernisation more accessible to small and medium-sized businesses."
